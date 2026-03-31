@@ -62,7 +62,7 @@ export default function LandingPage() {
           handle: "@foodie",
           testimonial: "The crust is finally perfect. Simply divine.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg?_wi=1",
           imageAlt: "luxury pizza close up",
         },
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@pizza_fan",
           testimonial: "Best value luxury pizza in town. Loved it!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pizza-wooden-background_23-2148574221.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pizza-wooden-background_23-2148574221.jpg?_wi=1",
           imageAlt: "best seller pizza slice",
         },
         {
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@pizzalover",
           testimonial: "The toppings are so fresh, best in the city.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-spreading-dough-with-rolling-pin_23-2148296910.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-spreading-dough-with-rolling-pin_23-2148296910.jpg?_wi=1",
           imageAlt: "fresh pasta dish",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@gourmet_eats",
           testimonial: "Authentic, high-quality, and delicious.",
           rating: 4,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg?_wi=1",
           imageAlt: "gourmet thin crust pizza",
         },
         {
@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -165,21 +165,21 @@ export default function LandingPage() {
           name: "Classic Margherita",
           price: "12.99",
           variant: "Best Seller",
-          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pizza-wooden-background_23-2148574221.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-pizza-wooden-background_23-2148574221.jpg?_wi=2",
         },
         {
           id: "p2",
           name: "Truffle Pasta",
           price: "14.99",
           variant: "Premium",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-spreading-dough-with-rolling-pin_23-2148296910.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-spreading-dough-with-rolling-pin_23-2148296910.jpg?_wi=2",
         },
         {
           id: "p3",
           name: "Pepperoni Feast",
           price: "15.99",
           variant: "Crowd Favorite",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg?_wi=2",
         },
       ]}
       title="Our Best Sellers"
@@ -198,7 +198,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-close-view-little-cheese-pizza-round-formed-inside-plate-dark-blue-background_140725-49031.jpg?_wi=3"
     />
   </div>
 
@@ -248,7 +248,7 @@ export default function LandingPage() {
           quote: "Arrived hot and fresh as promised. Great experience.",
           tag: "Delivered",
           avatarSrc: "http://img.b2bpic.net/free-photo/cropped-shot-glad-carefree-dark-skinned-female-recreate-cozy-cafeteria-tastes-delicious-exotic-cocktail-smiles-happily-as-being-satisfied-with-everything-has-specific-attractive-appearance_273609-2094.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-pizza-dough-with-wooden-board-parmesan-cheese_23-2148753785.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-pizza-dough-with-wooden-board-parmesan-cheese_23-2148753785.jpg?_wi=1",
           imageAlt: "pizza oven fire",
         },
         {
@@ -259,7 +259,7 @@ export default function LandingPage() {
           quote: "Consistently great flavor every single time.",
           tag: "Regular",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-woman-happy-after-shopping_23-2148660676.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chicken-pizza-with-olive-cheese-tomato-sauce_140725-2498.jpg?_wi=3",
           imageAlt: "luxury pizza close up",
         },
       ]}
@@ -301,7 +301,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-pizza-dough-with-wooden-board-parmesan-cheese_23-2148753785.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-pizza-dough-with-wooden-board-parmesan-cheese_23-2148753785.jpg?_wi=2"
       columns={[
         {
           title: "Menu",
